@@ -1,0 +1,32 @@
+{
+  "task_id": "D02",
+  "arm": "rag_tfidf",
+  "repeat": 0,
+  "retrieval_ms": 0.30319999996208935,
+  "document_ids": [
+    "cdc_conditions",
+    "cdc_behaviors",
+    "cdc_other",
+    "r0_known"
+  ],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 1142,
+    "candidatesTokenCount": 208,
+    "totalTokenCount": 2792,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1142
+      }
+    ],
+    "thoughtsTokenCount": 1442,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\n  \"status\": \"ok\",\n  \"constraint\": {\n    \"rhs\": \"stroke=1\",\n    \"lhs_fields\": [\n      \"heart_disease\",\n      \"hypertension\"\n    ],\n    \"required_all\": [],\n    \"required_any\": [\n      \"heart_disease=1\",\n      \"hypertension=1\"\n    ],\n    \"excluded_items\": [],\n    \"exclude_unknown\": true,\n    \"max_lhs\": 2\n  },\n  \"evidence_ids\": [\n    \"cdc_conditions\",\n    \"r0_known\"\n  ],\n  \"reason\": \"The request specifies using available binary yes/no diagnosis columns from the CDC conditions list (heart_disease and hypertension) as antecedent fields, requiring at least one positive diagnosis (heart_disease=1 or hypertension=1), limiting the antecedent to at most two items, and excluding missing/Unknown values.\"\n}",
+  "generation_ms": 15027.964700000666
+}

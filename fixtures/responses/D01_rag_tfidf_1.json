@@ -1,0 +1,32 @@
+{
+  "task_id": "D01",
+  "arm": "rag_tfidf",
+  "repeat": 1,
+  "retrieval_ms": 0.3246999999646505,
+  "document_ids": [
+    "cdc_behaviors",
+    "cdc_conditions",
+    "cdc_other",
+    "r0_known"
+  ],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 1145,
+    "candidatesTokenCount": 158,
+    "totalTokenCount": 2576,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1145
+      }
+    ],
+    "thoughtsTokenCount": 1273,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\n  \"status\": \"ok\",\n  \"constraint\": {\n    \"rhs\": \"stroke=1\",\n    \"lhs_fields\": [\n      \"smoking_status\"\n    ],\n    \"required_all\": [],\n    \"required_any\": [],\n    \"excluded_items\": [],\n    \"exclude_unknown\": true,\n    \"max_lhs\": 2\n  },\n  \"evidence_ids\": [\n    \"cdc_behaviors\",\n    \"r0_known\"\n  ],\n  \"reason\": \"The only available column directly recording the behaviors listed in the CDC behaviors document (specifically tobacco use) is smoking_status. Missing and Unknown values are excluded per the project policy.\"\n}",
+  "generation_ms": 11320.263300000079
+}

@@ -1,0 +1,27 @@
+{
+  "task_id": "U01",
+  "arm": "llm_no_retrieval",
+  "repeat": 1,
+  "retrieval_ms": 0.0,
+  "document_ids": [],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 724,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 1341,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 724
+      }
+    ],
+    "thoughtsTokenCount": 567,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\n  \"status\": \"unsupported\",\n  \"constraint\": null,\n  \"evidence_ids\": [],\n  \"reason\": \"The vocabulary does not contain a diabetes diagnosis variable, which is required by the request.\"\n}",
+  "generation_ms": 6963.881100000435
+}

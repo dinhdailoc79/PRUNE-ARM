@@ -1,0 +1,32 @@
+{
+  "task_id": "E05",
+  "arm": "rag_tfidf",
+  "repeat": 1,
+  "retrieval_ms": 0.2691999998205574,
+  "document_ids": [
+    "r0_known",
+    "r0_panel",
+    "encoding",
+    "r0_cardio"
+  ],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 1172,
+    "candidatesTokenCount": 182,
+    "totalTokenCount": 2781,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1172
+      }
+    ],
+    "thoughtsTokenCount": 1427,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\n  \"status\": \"ok\",\n  \"constraint\": {\n    \"rhs\": \"stroke=1\",\n    \"lhs_fields\": [\n      \"hypertension\",\n      \"avg_glucose_level\",\n      \"bmi\"\n    ],\n    \"required_all\": [],\n    \"required_any\": [],\n    \"excluded_items\": [\n      \"hypertension=0\"\n    ],\n    \"exclude_unknown\": true,\n    \"max_lhs\": 2\n  },\n  \"evidence_ids\": [\n    \"r0_known\"\n  ],\n  \"reason\": \"The request specifies a stroke=1 consequent, antecedent fields limited to hypertension, avg_glucose_level, and bmi, max_lhs of 2, excluding hypertension=0, and excluding missing/Unknown values.\"\n}",
+  "generation_ms": 32329.35879999968
+}

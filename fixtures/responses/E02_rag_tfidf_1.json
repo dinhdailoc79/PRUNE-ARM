@@ -1,0 +1,32 @@
+{
+  "task_id": "E02",
+  "arm": "rag_tfidf",
+  "repeat": 1,
+  "retrieval_ms": 0.3176000000166823,
+  "document_ids": [
+    "r0_known",
+    "encoding",
+    "r0_panel",
+    "retail"
+  ],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 1116,
+    "candidatesTokenCount": 106,
+    "totalTokenCount": 2399,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1116
+      }
+    ],
+    "thoughtsTokenCount": 1177,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\"status\":\"ok\",\"constraint\":{\"rhs\":\"stroke=0\",\"lhs_fields\":[\"age\",\"bmi\"],\"required_all\":[],\"required_any\":[],\"excluded_items\":[],\"exclude_unknown\":true,\"max_lhs\":2},\"evidence_ids\":[\"r0_known\"],\"reason\":\"The request maps directly to the schema with rhs='stroke=0', lhs_fields restricted to 'age' and 'bmi', max_lhs=2, and exclude_unknown=true to filter out missing and Unknown values.\"}",
+  "generation_ms": 10555.280500000208
+}

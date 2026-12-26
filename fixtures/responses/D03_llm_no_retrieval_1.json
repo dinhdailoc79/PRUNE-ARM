@@ -1,0 +1,27 @@
+{
+  "task_id": "D03",
+  "arm": "llm_no_retrieval",
+  "repeat": 1,
+  "retrieval_ms": 0.0,
+  "document_ids": [],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 726,
+    "candidatesTokenCount": 102,
+    "totalTokenCount": 1961,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 726
+      }
+    ],
+    "thoughtsTokenCount": 1133,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\"status\":\"ok\",\"constraint\":{\"rhs\":\"stroke=1\",\"lhs_fields\":[\"age\",\"bmi\",\"smoking_status\"],\"required_all\":[],\"required_any\":[],\"excluded_items\":[],\"exclude_unknown\":true,\"max_lhs\":2},\"evidence_ids\":[],\"reason\":\"The request specifies finding rules for stroke=1 using age, bmi, and smoking_status with 1 to 2 antecedent items, applying R0 known-value handling (exclude_unknown=true).\"}",
+  "generation_ms": 11396.061499999632
+}

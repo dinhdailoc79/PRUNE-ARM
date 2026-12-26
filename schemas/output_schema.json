@@ -1,0 +1,102 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "ok",
+        "unsupported"
+      ]
+    },
+    "constraint": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "rhs": {
+              "type": "string",
+              "enum": [
+                "stroke=0",
+                "stroke=1"
+              ]
+            },
+            "lhs_fields": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "Residence_type",
+                  "age",
+                  "avg_glucose_level",
+                  "bmi",
+                  "ever_married",
+                  "gender",
+                  "heart_disease",
+                  "hypertension",
+                  "smoking_status",
+                  "work_type"
+                ]
+              }
+            },
+            "required_all": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "required_any": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "excluded_items": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "exclude_unknown": {
+              "type": "boolean"
+            },
+            "max_lhs": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 3
+            }
+          },
+          "required": [
+            "rhs",
+            "lhs_fields",
+            "required_all",
+            "required_any",
+            "excluded_items",
+            "exclude_unknown",
+            "max_lhs"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reason": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "status",
+    "constraint",
+    "evidence_ids",
+    "reason"
+  ]
+}

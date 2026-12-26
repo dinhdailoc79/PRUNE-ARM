@@ -1,0 +1,32 @@
+{
+  "task_id": "D03",
+  "arm": "rag_tfidf",
+  "repeat": 1,
+  "retrieval_ms": 0.26459999980943394,
+  "document_ids": [
+    "r0_panel",
+    "r0_known",
+    "r0_cardio",
+    "cdc_other"
+  ],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 1148,
+    "candidatesTokenCount": 166,
+    "totalTokenCount": 2280,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1148
+      }
+    ],
+    "thoughtsTokenCount": 966,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\n  \"status\": \"ok\",\n  \"constraint\": {\n    \"rhs\": \"stroke=1\",\n    \"lhs_fields\": [\n      \"age\",\n      \"bmi\",\n      \"smoking_status\"\n    ],\n    \"required_all\": [],\n    \"required_any\": [],\n    \"excluded_items\": [],\n    \"exclude_unknown\": true,\n    \"max_lhs\": 2\n  },\n  \"evidence_ids\": [\n    \"r0_known\"\n  ],\n  \"reason\": \"The request specifies stroke=1 as the consequent, with age, bmi, and smoking_status as allowed antecedent fields, a maximum antecedent length of 2, and R0 known-value handling enabled.\"\n}",
+  "generation_ms": 10435.850900000332
+}

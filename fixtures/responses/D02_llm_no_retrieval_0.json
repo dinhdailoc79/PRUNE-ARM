@@ -1,0 +1,27 @@
+{
+  "task_id": "D02",
+  "arm": "llm_no_retrieval",
+  "repeat": 0,
+  "retrieval_ms": 0.0,
+  "document_ids": [],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 742,
+    "candidatesTokenCount": 171,
+    "totalTokenCount": 2190,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 742
+      }
+    ],
+    "thoughtsTokenCount": 1277,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\n  \"status\": \"ok\",\n  \"constraint\": {\n    \"rhs\": \"stroke=1\",\n    \"lhs_fields\": [\n      \"heart_disease\",\n      \"hypertension\"\n    ],\n    \"required_all\": [],\n    \"required_any\": [\n      \"heart_disease=1\",\n      \"hypertension=1\"\n    ],\n    \"excluded_items\": [],\n    \"exclude_unknown\": true,\n    \"max_lhs\": 2\n  },\n  \"evidence_ids\": [],\n  \"reason\": \"Selected heart_disease and hypertension as the only available binary diagnosis columns, requiring at least one positive diagnosis (value 1), limiting the antecedent to at most two items, and excluding missing/Unknown values.\"\n}",
+  "generation_ms": 32867.63669999982
+}

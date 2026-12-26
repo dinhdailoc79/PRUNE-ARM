@@ -1,0 +1,32 @@
+{
+  "task_id": "E02",
+  "arm": "rag_tfidf",
+  "repeat": 0,
+  "retrieval_ms": 0.3176000000166823,
+  "document_ids": [
+    "r0_known",
+    "encoding",
+    "r0_panel",
+    "retail"
+  ],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 1116,
+    "candidatesTokenCount": 149,
+    "totalTokenCount": 2186,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1116
+      }
+    ],
+    "thoughtsTokenCount": 921,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\n  \"status\": \"ok\",\n  \"constraint\": {\n    \"rhs\": \"stroke=0\",\n    \"lhs_fields\": [\n      \"age\",\n      \"bmi\"\n    ],\n    \"required_all\": [],\n    \"required_any\": [],\n    \"excluded_items\": [],\n    \"exclude_unknown\": true,\n    \"max_lhs\": 2\n  },\n  \"evidence_ids\": [\n    \"r0_known\"\n  ],\n  \"reason\": \"The request asks for rules concluding stroke=0, restricting the antecedent to age and bmi with a maximum of two items, and excluding missing and Unknown values.\"\n}",
+  "generation_ms": 10602.716299999884
+}

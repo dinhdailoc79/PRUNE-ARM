@@ -1,0 +1,32 @@
+{
+  "task_id": "D04",
+  "arm": "rag_tfidf",
+  "repeat": 0,
+  "retrieval_ms": 0.32959999998638523,
+  "document_ids": [
+    "r0_cardio",
+    "r0_panel",
+    "r0_known",
+    "cdc_other"
+  ],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 1154,
+    "candidatesTokenCount": 218,
+    "totalTokenCount": 2788,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1154
+      }
+    ],
+    "thoughtsTokenCount": 1416,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\n  \"status\": \"ok\",\n  \"constraint\": {\n    \"rhs\": \"stroke=1\",\n    \"lhs_fields\": [\n      \"age\",\n      \"hypertension\",\n      \"heart_disease\",\n      \"avg_glucose_level\",\n      \"bmi\",\n      \"smoking_status\"\n    ],\n    \"required_all\": [],\n    \"required_any\": [\n      \"hypertension=1\",\n      \"heart_disease=1\"\n    ],\n    \"excluded_items\": [],\n    \"exclude_unknown\": true,\n    \"max_lhs\": 3\n  },\n  \"evidence_ids\": [\n    \"r0_cardio\",\n    \"r0_panel\",\n    \"r0_known\"\n  ],\n  \"reason\": \"Extracted the R0 cardio-focused rule definition, applying the clinical panel, known-value handling, and length cap of 3 as specified in the project policies.\"\n}",
+  "generation_ms": 13695.02169999987
+}

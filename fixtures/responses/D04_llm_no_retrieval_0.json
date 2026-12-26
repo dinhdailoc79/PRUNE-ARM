@@ -1,0 +1,27 @@
+{
+  "task_id": "D04",
+  "arm": "llm_no_retrieval",
+  "repeat": 0,
+  "retrieval_ms": 0.0,
+  "document_ids": [],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 732,
+    "candidatesTokenCount": 36,
+    "totalTokenCount": 2303,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 732
+      }
+    ],
+    "thoughtsTokenCount": 1535,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\"status\":\"unsupported\",\"constraint\":null,\"evidence_ids\":[],\"reason\":\"The project-specific R0 cardio-focused rule definition is not defined in the context.\"}",
+  "generation_ms": 11170.614399999977
+}

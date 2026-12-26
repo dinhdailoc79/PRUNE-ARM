@@ -1,0 +1,32 @@
+{
+  "task_id": "E06",
+  "arm": "rag_tfidf",
+  "repeat": 0,
+  "retrieval_ms": 0.2816000001075736,
+  "document_ids": [
+    "encoding",
+    "r0_panel",
+    "r0_known",
+    "r0_cardio"
+  ],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 1179,
+    "candidatesTokenCount": 122,
+    "totalTokenCount": 2652,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1179
+      }
+    ],
+    "thoughtsTokenCount": 1351,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\"status\":\"ok\",\"constraint\":{\"rhs\":\"stroke=1\",\"lhs_fields\":[\"age\",\"avg_glucose_level\",\"hypertension\",\"heart_disease\"],\"required_all\":[\"age=Q4\",\"avg_glucose_level=Q4\"],\"required_any\":[],\"excluded_items\":[],\"exclude_unknown\":true,\"max_lhs\":3},\"evidence_ids\":[],\"reason\":\"The request maps directly to the schema constraints with rhs='stroke=1', specific lhs_fields, required_all containing both Q4 items, max_lhs=3, and exclude_unknown=true.\"}",
+  "generation_ms": 11594.420999999784
+}

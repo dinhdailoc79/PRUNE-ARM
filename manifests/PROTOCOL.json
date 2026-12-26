@@ -1,0 +1,72 @@
+{
+  "benchmark_id": "R2_support_closed_revision_2",
+  "date": "2026-10-25",
+  "status": "OFFLINE_DETERMINISTIC_BENCHMARK_REV2",
+  "work_order": "WORK_ORDER_R2_REVISION_2_GEMINI.md",
+  "data_sources": {
+    "stroke": {
+      "path": "data\\raw\\healthcare_dataset_stroke.csv",
+      "sha256": "644d473b05d2797006bd94865e4f8bb057f0c721617911613c82c8fcfc707420",
+      "n_rows": 5110,
+      "stroke_prevalence": 249,
+      "seeds": [
+        42,
+        123,
+        2026,
+        7,
+        17
+      ],
+      "split": "stratified 70/30 (3,577 discovery / 1,533 validation)"
+    },
+    "groceries": {
+      "path": "data\\raw\\groceries_transactions.csv",
+      "sha256": "ff1be892fd6b9b57d1a7bc50de067798963dda607619645988b21789bf23ae3b",
+      "n_baskets": 9835,
+      "unique_items": 169,
+      "policy": "GR01.A (RHS=whole milk, 14 allowed items, required yogurt/curd, max_lhs=3)"
+    }
+  },
+  "thresholds": {
+    "support_levels": [
+      "0.001",
+      "0.0025",
+      "0.005",
+      "0.01",
+      "0.02",
+      "0.04",
+      "0.05"
+    ],
+    "min_confidence": 0.1,
+    "min_lift": 1.0,
+    "max_length": 4,
+    "primary_sigma": "0.01",
+    "integer_cutoff_rule": "ceil(Decimal(sigma_str) * N)"
+  },
+  "methods": {
+    "active_methods": [
+      "POST_VERTICAL",
+      "PUSH",
+      "TARGET_FILTER",
+      "POST_FP",
+      "PROJECTED_FP",
+      "SPMF_FPCLOSE_FULL",
+      "SPMF_FPCLOSE_PROJECTED"
+    ],
+    "timing_scope": "From encoded D + symbolic policy to materialized G; method-specific preparation included inside timer; common raw parsing outside timer."
+  },
+  "execution": {
+    "repeats": 3,
+    "warmup_per_cell": 1,
+    "scheduler_seed": 20261025,
+    "timeout_per_invocation_sec": 60,
+    "total_benchmark_timeout_sec": 1800
+  },
+  "environment": {
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "mlxtend": "0.25.0",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "scipy": "1.17.1"
+  }
+}

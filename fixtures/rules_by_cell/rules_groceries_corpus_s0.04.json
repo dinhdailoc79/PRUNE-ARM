@@ -1,0 +1,12 @@
+[
+  {
+    "lhs": [
+      "item=yogurt"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 1372,
+    "b": 2513,
+    "ab": 551
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "task_id": "E04",
+  "arm": "rag_tfidf",
+  "repeat": 1,
+  "retrieval_ms": 0.28980000024603214,
+  "document_ids": [
+    "r0_known",
+    "r0_panel",
+    "r0_cardio",
+    "encoding"
+  ],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 1170,
+    "candidatesTokenCount": 175,
+    "totalTokenCount": 2558,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1170
+      }
+    ],
+    "thoughtsTokenCount": 1213,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\n  \"status\": \"ok\",\n  \"constraint\": {\n    \"rhs\": \"stroke=1\",\n    \"lhs_fields\": [\n      \"age\",\n      \"bmi\",\n      \"smoking_status\"\n    ],\n    \"required_all\": [\n      \"smoking_status=smokes\"\n    ],\n    \"required_any\": [],\n    \"excluded_items\": [],\n    \"exclude_unknown\": true,\n    \"max_lhs\": 2\n  },\n  \"evidence_ids\": [\n    \"r0_known\"\n  ],\n  \"reason\": \"The request specifies concluding stroke=1 with at most two antecedent items from age, bmi, and smoking_status, requiring smoking_status=smokes and excluding missing/Unknown values.\"\n}",
+  "generation_ms": 12913.039600000047
+}

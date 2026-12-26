@@ -1,0 +1,27 @@
+{
+  "task_id": "E03",
+  "arm": "llm_no_retrieval",
+  "repeat": 1,
+  "retrieval_ms": 0.0,
+  "document_ids": [],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 733,
+    "candidatesTokenCount": 187,
+    "totalTokenCount": 2318,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 733
+      }
+    ],
+    "thoughtsTokenCount": 1398,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\n  \"status\": \"ok\",\n  \"constraint\": {\n    \"rhs\": \"stroke=1\",\n    \"lhs_fields\": [\n      \"age\",\n      \"heart_disease\",\n      \"hypertension\"\n    ],\n    \"required_all\": [],\n    \"required_any\": [\n      \"heart_disease=1\",\n      \"hypertension=1\"\n    ],\n    \"excluded_items\": [],\n    \"exclude_unknown\": true,\n    \"max_lhs\": 3\n  },\n  \"evidence_ids\": [],\n  \"reason\": \"The request is mapped to the schema constraints, specifying stroke=1 as the consequent, limiting antecedent fields to age, heart_disease, and hypertension, requiring at least one of heart_disease=1 or hypertension=1, and excluding missing/unknown values.\"\n}",
+  "generation_ms": 11168.791300000066
+}

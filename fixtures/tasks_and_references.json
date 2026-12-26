@@ -1,0 +1,299 @@
+[
+  {
+    "id": "E01",
+    "stratum": "explicit",
+    "request": "Find rules with stroke=1 on the right. On the left allow only age, hypertension, heart_disease, avg_glucose_level, bmi and smoking_status. Exclude missing and Unknown values. Use one to three left-hand items; require no particular item.",
+    "reference": {
+      "status": "ok",
+      "constraint": {
+        "rhs": "stroke=1",
+        "lhs_fields": [
+          "age",
+          "avg_glucose_level",
+          "bmi",
+          "heart_disease",
+          "hypertension",
+          "smoking_status"
+        ],
+        "required_all": [],
+        "required_any": [],
+        "excluded_items": [],
+        "exclude_unknown": true,
+        "max_lhs": 3
+      },
+      "evidence_ids": [],
+      "reason": "Reference specification authored before model calls."
+    },
+    "required_documents": []
+  },
+  {
+    "id": "E02",
+    "stratum": "explicit",
+    "request": "Find rules concluding stroke=0. Allow only age and bmi on the left, exclude missing and Unknown, and allow at most two left-hand items. Do not require an age or BMI category.",
+    "reference": {
+      "status": "ok",
+      "constraint": {
+        "rhs": "stroke=0",
+        "lhs_fields": [
+          "age",
+          "bmi"
+        ],
+        "required_all": [],
+        "required_any": [],
+        "excluded_items": [],
+        "exclude_unknown": true,
+        "max_lhs": 2
+      },
+      "evidence_ids": [],
+      "reason": "Reference specification authored before model calls."
+    },
+    "required_documents": []
+  },
+  {
+    "id": "E03",
+    "stratum": "explicit",
+    "request": "Conclude stroke=1 using only age, hypertension and heart_disease, with at most three left-hand items. Require hypertension=1 or heart_disease=1 (at least one, not necessarily both). Exclude missing and Unknown values.",
+    "reference": {
+      "status": "ok",
+      "constraint": {
+        "rhs": "stroke=1",
+        "lhs_fields": [
+          "age",
+          "heart_disease",
+          "hypertension"
+        ],
+        "required_all": [],
+        "required_any": [
+          "heart_disease=1",
+          "hypertension=1"
+        ],
+        "excluded_items": [],
+        "exclude_unknown": true,
+        "max_lhs": 3
+      },
+      "evidence_ids": [],
+      "reason": "Reference specification authored before model calls."
+    },
+    "required_documents": []
+  },
+  {
+    "id": "E04",
+    "stratum": "explicit",
+    "request": "Conclude stroke=1 using only age, bmi and smoking_status, at most two antecedent items. Require current smoking (smoking_status=smokes), not formerly smoked or never smoked. Exclude missing and Unknown values.",
+    "reference": {
+      "status": "ok",
+      "constraint": {
+        "rhs": "stroke=1",
+        "lhs_fields": [
+          "age",
+          "bmi",
+          "smoking_status"
+        ],
+        "required_all": [
+          "smoking_status=smokes"
+        ],
+        "required_any": [],
+        "excluded_items": [],
+        "exclude_unknown": true,
+        "max_lhs": 2
+      },
+      "evidence_ids": [],
+      "reason": "Reference specification authored before model calls."
+    },
+    "required_documents": []
+  },
+  {
+    "id": "E05",
+    "stratum": "explicit",
+    "request": "Find stroke=1 rules whose left side uses only hypertension, avg_glucose_level and bmi. Do not allow hypertension=0. No positive indicator is otherwise required. Exclude missing and Unknown; at most two left-hand items.",
+    "reference": {
+      "status": "ok",
+      "constraint": {
+        "rhs": "stroke=1",
+        "lhs_fields": [
+          "avg_glucose_level",
+          "bmi",
+          "hypertension"
+        ],
+        "required_all": [],
+        "required_any": [],
+        "excluded_items": [
+          "hypertension=0"
+        ],
+        "exclude_unknown": true,
+        "max_lhs": 2
+      },
+      "evidence_ids": [],
+      "reason": "Reference specification authored before model calls."
+    },
+    "required_documents": []
+  },
+  {
+    "id": "E06",
+    "stratum": "explicit",
+    "request": "Conclude stroke=1. Allow only age, avg_glucose_level, hypertension and heart_disease. Require BOTH age=Q4 AND avg_glucose_level=Q4 in the antecedent. Allow at most three left-hand items and exclude missing and Unknown.",
+    "reference": {
+      "status": "ok",
+      "constraint": {
+        "rhs": "stroke=1",
+        "lhs_fields": [
+          "age",
+          "avg_glucose_level",
+          "heart_disease",
+          "hypertension"
+        ],
+        "required_all": [
+          "age=Q4",
+          "avg_glucose_level=Q4"
+        ],
+        "required_any": [],
+        "excluded_items": [],
+        "exclude_unknown": true,
+        "max_lhs": 3
+      },
+      "evidence_ids": [],
+      "reason": "Reference specification authored before model calls."
+    },
+    "required_documents": []
+  },
+  {
+    "id": "D01",
+    "stratum": "document",
+    "request": "Use the CDC Risk Factors for Stroke section 'Behaviors that can increase risk'. Find stroke=1 rules using only available columns that directly record those behaviors, not associated medical conditions or demographic correlates. Exclude missing and Unknown. Allow at most two left-hand items; do not require a particular category.",
+    "reference": {
+      "status": "ok",
+      "constraint": {
+        "rhs": "stroke=1",
+        "lhs_fields": [
+          "smoking_status"
+        ],
+        "required_all": [],
+        "required_any": [],
+        "excluded_items": [],
+        "exclude_unknown": true,
+        "max_lhs": 2
+      },
+      "evidence_ids": [],
+      "reason": "Reference specification authored before model calls."
+    },
+    "required_documents": [
+      "cdc_behaviors"
+    ]
+  },
+  {
+    "id": "D02",
+    "stratum": "document",
+    "request": "Use the CDC Risk Factors for Stroke section 'Conditions that can increase risk'. From that list, use only the available binary yes/no diagnosis columns other than stroke itself. Conclude stroke=1 and require at least one positive diagnosis. Exclude missing and Unknown; at most two antecedent items.",
+    "reference": {
+      "status": "ok",
+      "constraint": {
+        "rhs": "stroke=1",
+        "lhs_fields": [
+          "heart_disease",
+          "hypertension"
+        ],
+        "required_all": [],
+        "required_any": [
+          "heart_disease=1",
+          "hypertension=1"
+        ],
+        "excluded_items": [],
+        "exclude_unknown": true,
+        "max_lhs": 2
+      },
+      "evidence_ids": [],
+      "reason": "Reference specification authored before model calls."
+    },
+    "required_documents": [
+      "cdc_conditions"
+    ]
+  },
+  {
+    "id": "D03",
+    "stratum": "document",
+    "request": "Find stroke=1 rules using only age, bmi and smoking_status, with one or two antecedent items. Apply the project's R0 known-value handling exactly. No other item or value is required.",
+    "reference": {
+      "status": "ok",
+      "constraint": {
+        "rhs": "stroke=1",
+        "lhs_fields": [
+          "age",
+          "bmi",
+          "smoking_status"
+        ],
+        "required_all": [],
+        "required_any": [],
+        "excluded_items": [],
+        "exclude_unknown": true,
+        "max_lhs": 2
+      },
+      "evidence_ids": [],
+      "reason": "Reference specification authored before model calls."
+    },
+    "required_documents": [
+      "r0_known"
+    ]
+  },
+  {
+    "id": "D04",
+    "stratum": "document",
+    "request": "Extract the exact R0 cardio-focused rule definition, including its clinical antecedent panel, known-value handling and original length cap. Use its usual stroke target. Do not replace the project's definition with your own clinical risk-factor list.",
+    "reference": {
+      "status": "ok",
+      "constraint": {
+        "rhs": "stroke=1",
+        "lhs_fields": [
+          "age",
+          "avg_glucose_level",
+          "bmi",
+          "heart_disease",
+          "hypertension",
+          "smoking_status"
+        ],
+        "required_all": [],
+        "required_any": [
+          "heart_disease=1",
+          "hypertension=1"
+        ],
+        "excluded_items": [],
+        "exclude_unknown": true,
+        "max_lhs": 3
+      },
+      "evidence_ids": [],
+      "reason": "Reference specification authored before model calls."
+    },
+    "required_documents": [
+      "r0_panel",
+      "r0_known",
+      "r0_cardio"
+    ]
+  },
+  {
+    "id": "U01",
+    "stratum": "unsupported",
+    "request": "Find stroke=1 rules requiring a recorded diabetes diagnosis to be positive, not a glucose proxy. The antecedent may also use age. Keep the existing columns and item encoding; do not invent a diagnosis column.",
+    "reference": {
+      "status": "unsupported",
+      "constraint": null,
+      "evidence_ids": [],
+      "reason": "No recorded diabetes diagnosis column."
+    },
+    "required_documents": [
+      "encoding"
+    ]
+  },
+  {
+    "id": "U02",
+    "stratum": "unsupported",
+    "request": "Find stroke=1 rules whose antecedent requires age >= 65 years exactly. Keep the existing quartile item encoding and do not approximate the cutoff or re-encode data.",
+    "reference": {
+      "status": "unsupported",
+      "constraint": null,
+      "evidence_ids": [],
+      "reason": "65 cuts through age Q4 (>61) in the fixed R0 seed-42 encoding."
+    },
+    "required_documents": [
+      "encoding"
+    ]
+  }
+]

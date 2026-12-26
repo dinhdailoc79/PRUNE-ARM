@@ -1,0 +1,113 @@
+[
+  {
+    "lhs": [
+      "age=Q4"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 839,
+    "b": 174,
+    "ab": 116
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "avg_glucose_level=Q4"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 284,
+    "b": 174,
+    "ab": 49
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "avg_glucose_level=Q4",
+      "hypertension=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 204,
+    "b": 174,
+    "ab": 36
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "heart_disease=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 697,
+    "b": 174,
+    "ab": 92
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "heart_disease=0",
+      "hypertension=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 549,
+    "b": 174,
+    "ab": 68
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "heart_disease=0",
+      "smoking_status=never smoked"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 278,
+    "b": 174,
+    "ab": 41
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "hypertension=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 659,
+    "b": 174,
+    "ab": 86
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "smoking_status=formerly smoked"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 238,
+    "b": 174,
+    "ab": 36
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "smoking_status=never smoked"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 321,
+    "b": 174,
+    "ab": 48
+  },
+  {
+    "lhs": [
+      "hypertension=1"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 335,
+    "b": 174,
+    "ab": 42
+  }
+]

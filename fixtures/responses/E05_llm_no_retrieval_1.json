@@ -1,0 +1,27 @@
+{
+  "task_id": "E05",
+  "arm": "llm_no_retrieval",
+  "repeat": 1,
+  "retrieval_ms": 0.0,
+  "document_ids": [],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 731,
+    "candidatesTokenCount": 167,
+    "totalTokenCount": 1886,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 731
+      }
+    ],
+    "thoughtsTokenCount": 988,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\n  \"status\": \"ok\",\n  \"constraint\": {\n    \"rhs\": \"stroke=1\",\n    \"lhs_fields\": [\n      \"hypertension\",\n      \"avg_glucose_level\",\n      \"bmi\"\n    ],\n    \"required_all\": [],\n    \"required_any\": [],\n    \"excluded_items\": [\n      \"hypertension=0\"\n    ],\n    \"exclude_unknown\": true,\n    \"max_lhs\": 2\n  },\n  \"evidence_ids\": [],\n  \"reason\": \"The request specifies rules for stroke=1 with antecedent fields limited to hypertension, avg_glucose_level, and bmi, max 2 items, excluding hypertension=0 and missing/Unknown values.\"\n}",
+  "generation_ms": 21434.753499999715
+}

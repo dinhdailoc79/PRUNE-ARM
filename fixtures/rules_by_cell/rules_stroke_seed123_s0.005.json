@@ -1,0 +1,471 @@
+[
+  {
+    "lhs": [
+      "age=Q4"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 851,
+    "b": 174,
+    "ab": 120
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "avg_glucose_level=Q1"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 188,
+    "b": 174,
+    "ab": 26
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "avg_glucose_level=Q1",
+      "heart_disease=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 158,
+    "b": 174,
+    "ab": 20
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "avg_glucose_level=Q3"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 193,
+    "b": 174,
+    "ab": 21
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "avg_glucose_level=Q3",
+      "heart_disease=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 166,
+    "b": 174,
+    "ab": 19
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "avg_glucose_level=Q3",
+      "hypertension=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 157,
+    "b": 174,
+    "ab": 18
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "avg_glucose_level=Q4"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 299,
+    "b": 174,
+    "ab": 56
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "avg_glucose_level=Q4",
+      "heart_disease=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 227,
+    "b": 174,
+    "ab": 40
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "avg_glucose_level=Q4",
+      "hypertension=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 208,
+    "b": 174,
+    "ab": 38
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "avg_glucose_level=Q4",
+      "hypertension=1"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 91,
+    "b": 174,
+    "ab": 18
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "avg_glucose_level=Q4",
+      "smoking_status=formerly smoked"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 96,
+    "b": 174,
+    "ab": 19
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "avg_glucose_level=Q4",
+      "smoking_status=never smoked"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 126,
+    "b": 174,
+    "ab": 23
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "bmi=Q2"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 231,
+    "b": 174,
+    "ab": 36
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "bmi=Q2",
+      "heart_disease=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 188,
+    "b": 174,
+    "ab": 29
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "bmi=Q2",
+      "hypertension=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 186,
+    "b": 174,
+    "ab": 24
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "bmi=Q3"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 269,
+    "b": 174,
+    "ab": 29
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "bmi=Q3",
+      "hypertension=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 208,
+    "b": 174,
+    "ab": 21
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "heart_disease=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 702,
+    "b": 174,
+    "ab": 93
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "heart_disease=0",
+      "hypertension=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 543,
+    "b": 174,
+    "ab": 64
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "heart_disease=0",
+      "hypertension=1"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 159,
+    "b": 174,
+    "ab": 29
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "heart_disease=0",
+      "smoking_status=formerly smoked"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 205,
+    "b": 174,
+    "ab": 29
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "heart_disease=0",
+      "smoking_status=never smoked"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 280,
+    "b": 174,
+    "ab": 36
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "heart_disease=1"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 149,
+    "b": 174,
+    "ab": 27
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "heart_disease=1",
+      "hypertension=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 110,
+    "b": 174,
+    "ab": 19
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "hypertension=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 653,
+    "b": 174,
+    "ab": 83
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "hypertension=0",
+      "smoking_status=formerly smoked"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 197,
+    "b": 174,
+    "ab": 28
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "hypertension=0",
+      "smoking_status=never smoked"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 238,
+    "b": 174,
+    "ab": 25
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "hypertension=1"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 198,
+    "b": 174,
+    "ab": 37
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "hypertension=1",
+      "smoking_status=never smoked"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 94,
+    "b": 174,
+    "ab": 20
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "smoking_status=formerly smoked"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 254,
+    "b": 174,
+    "ab": 39
+  },
+  {
+    "lhs": [
+      "age=Q4",
+      "smoking_status=never smoked"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 332,
+    "b": 174,
+    "ab": 45
+  },
+  {
+    "lhs": [
+      "avg_glucose_level=Q4",
+      "heart_disease=0",
+      "hypertension=1"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 123,
+    "b": 174,
+    "ab": 19
+  },
+  {
+    "lhs": [
+      "avg_glucose_level=Q4",
+      "heart_disease=1"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 96,
+    "b": 174,
+    "ab": 21
+  },
+  {
+    "lhs": [
+      "avg_glucose_level=Q4",
+      "hypertension=1"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 149,
+    "b": 174,
+    "ab": 24
+  },
+  {
+    "lhs": [
+      "avg_glucose_level=Q4",
+      "smoking_status=formerly smoked"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 176,
+    "b": 174,
+    "ab": 21
+  },
+  {
+    "lhs": [
+      "heart_disease=0",
+      "hypertension=1"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 311,
+    "b": 174,
+    "ab": 40
+  },
+  {
+    "lhs": [
+      "heart_disease=0",
+      "hypertension=1",
+      "smoking_status=never smoked"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 149,
+    "b": 174,
+    "ab": 21
+  },
+  {
+    "lhs": [
+      "heart_disease=1"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 199,
+    "b": 174,
+    "ab": 34
+  },
+  {
+    "lhs": [
+      "heart_disease=1",
+      "hypertension=0"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 151,
+    "b": 174,
+    "ab": 24
+  },
+  {
+    "lhs": [
+      "hypertension=1"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 359,
+    "b": 174,
+    "ab": 50
+  },
+  {
+    "lhs": [
+      "hypertension=1",
+      "smoking_status=never smoked"
+    ],
+    "rhs": "stroke=1",
+    "N": 3577,
+    "a": 168,
+    "b": 174,
+    "ab": 24
+  }
+]

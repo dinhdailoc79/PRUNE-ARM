@@ -1,0 +1,422 @@
+{
+  "E01": {
+    "documents": [
+      {
+        "id": "r0_panel",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "The R0 clinical antecedent panel consists of age, hypertension, heart_disease, avg_glucose_level, bmi, and smoking_status. Every antecedent item must belong to that panel when the R0 panel is requested. The R0 target is stroke=1. This is the project's analysis scope, not a medically exhaustive list of risk factors."
+      },
+      {
+        "id": "r0_known",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "R0 known-value handling: items whose value is missing or Unknown are excluded from constrained rule antecedents. Unknown smoking status is not recoded as never smoked. This filters candidate rule items only: all discovery rows remain in support, confidence and lift denominators. No complete-case cohort is created."
+      },
+      {
+        "id": "encoding",
+        "source": "experiments/real_data/run_stroke_comparison.py:encode",
+        "kind": "implementation_documentation",
+        "text": "R0 encoding replaces age, avg_glucose_level and bmi with training quartile labels Q1 through Q4, retaining missing explicitly. These are empirical bins, not clinical diagnostic thresholds. Exact numeric predicates that cut through a bin cannot be represented without changing the encoding; do not approximate them with a quartile. avg_glucose_level is not a recorded diabetes diagnosis."
+      },
+      {
+        "id": "r0_cardio",
+        "source": "experiments/real_data/run_stroke_comparison.py:relevant/evaluate_rules",
+        "kind": "project_analysis_policy",
+        "text": "R0 cardio-focused means a rule already satisfies the R0 clinical panel and known-value handling, and its antecedent contains at least one of hypertension=1 OR heart_disease=1. It does not require both diagnoses, and negative indicators do not satisfy this positive-cardio requirement. The original R0 length cap is three antecedent items."
+      }
+    ],
+    "scores": [
+      0.34391269614881137,
+      0.16685718294416205,
+      0.13075412503494044,
+      0.12387495622162828
+    ],
+    "retrieval_ms": 0.449799999842071
+  },
+  "E02": {
+    "documents": [
+      {
+        "id": "r0_known",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "R0 known-value handling: items whose value is missing or Unknown are excluded from constrained rule antecedents. Unknown smoking status is not recoded as never smoked. This filters candidate rule items only: all discovery rows remain in support, confidence and lift denominators. No complete-case cohort is created."
+      },
+      {
+        "id": "encoding",
+        "source": "experiments/real_data/run_stroke_comparison.py:encode",
+        "kind": "implementation_documentation",
+        "text": "R0 encoding replaces age, avg_glucose_level and bmi with training quartile labels Q1 through Q4, retaining missing explicitly. These are empirical bins, not clinical diagnostic thresholds. Exact numeric predicates that cut through a bin cannot be represented without changing the encoding; do not approximate them with a quartile. avg_glucose_level is not a recorded diabetes diagnosis."
+      },
+      {
+        "id": "r0_panel",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "The R0 clinical antecedent panel consists of age, hypertension, heart_disease, avg_glucose_level, bmi, and smoking_status. Every antecedent item must belong to that panel when the R0 panel is requested. The R0 target is stroke=1. This is the project's analysis scope, not a medically exhaustive list of risk factors."
+      },
+      {
+        "id": "retail",
+        "source": "local:unrelated-domain-note",
+        "kind": "authored_distractor",
+        "text": "In grocery basket mining, antecedents and consequents can be products such as bread, milk or fruit. Retail category restrictions describe a different dataset and must not be applied to the Stroke columns."
+      }
+    ],
+    "scores": [
+      0.19768375103397093,
+      0.12143040278868812,
+      0.11939156443682139,
+      0.07251152166204725
+    ],
+    "retrieval_ms": 0.3176000000166823
+  },
+  "E03": {
+    "documents": [
+      {
+        "id": "r0_panel",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "The R0 clinical antecedent panel consists of age, hypertension, heart_disease, avg_glucose_level, bmi, and smoking_status. Every antecedent item must belong to that panel when the R0 panel is requested. The R0 target is stroke=1. This is the project's analysis scope, not a medically exhaustive list of risk factors."
+      },
+      {
+        "id": "r0_cardio",
+        "source": "experiments/real_data/run_stroke_comparison.py:relevant/evaluate_rules",
+        "kind": "project_analysis_policy",
+        "text": "R0 cardio-focused means a rule already satisfies the R0 clinical panel and known-value handling, and its antecedent contains at least one of hypertension=1 OR heart_disease=1. It does not require both diagnoses, and negative indicators do not satisfy this positive-cardio requirement. The original R0 length cap is three antecedent items."
+      },
+      {
+        "id": "r0_known",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "R0 known-value handling: items whose value is missing or Unknown are excluded from constrained rule antecedents. Unknown smoking status is not recoded as never smoked. This filters candidate rule items only: all discovery rows remain in support, confidence and lift denominators. No complete-case cohort is created."
+      },
+      {
+        "id": "cdc_behaviors",
+        "source": "https://www.cdc.gov/stroke/risk-factors/index.html",
+        "kind": "primary_source_paraphrase",
+        "text": "CDC Risk Factors for Stroke, Behaviors that can increase risk: the behaviors discussed are diet, physical activity, alcohol consumption and tobacco use or cigarette smoking. Obesity, hypertension, high cholesterol and diabetes are also mentioned as conditions connected with behaviors; they are not direct measurements of those behaviors."
+      }
+    ],
+    "scores": [
+      0.21283231658735793,
+      0.19637049580466104,
+      0.17239200994204143,
+      0.046858882875545724
+    ],
+    "retrieval_ms": 0.32210000017585116
+  },
+  "E04": {
+    "documents": [
+      {
+        "id": "r0_known",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "R0 known-value handling: items whose value is missing or Unknown are excluded from constrained rule antecedents. Unknown smoking status is not recoded as never smoked. This filters candidate rule items only: all discovery rows remain in support, confidence and lift denominators. No complete-case cohort is created."
+      },
+      {
+        "id": "r0_panel",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "The R0 clinical antecedent panel consists of age, hypertension, heart_disease, avg_glucose_level, bmi, and smoking_status. Every antecedent item must belong to that panel when the R0 panel is requested. The R0 target is stroke=1. This is the project's analysis scope, not a medically exhaustive list of risk factors."
+      },
+      {
+        "id": "r0_cardio",
+        "source": "experiments/real_data/run_stroke_comparison.py:relevant/evaluate_rules",
+        "kind": "project_analysis_policy",
+        "text": "R0 cardio-focused means a rule already satisfies the R0 clinical panel and known-value handling, and its antecedent contains at least one of hypertension=1 OR heart_disease=1. It does not require both diagnoses, and negative indicators do not satisfy this positive-cardio requirement. The original R0 length cap is three antecedent items."
+      },
+      {
+        "id": "encoding",
+        "source": "experiments/real_data/run_stroke_comparison.py:encode",
+        "kind": "implementation_documentation",
+        "text": "R0 encoding replaces age, avg_glucose_level and bmi with training quartile labels Q1 through Q4, retaining missing explicitly. These are empirical bins, not clinical diagnostic thresholds. Exact numeric predicates that cut through a bin cannot be represented without changing the encoding; do not approximate them with a quartile. avg_glucose_level is not a recorded diabetes diagnosis."
+      }
+    ],
+    "scores": [
+      0.23194486634381334,
+      0.2151739021283155,
+      0.11614991103778713,
+      0.056959020521183734
+    ],
+    "retrieval_ms": 0.28980000024603214
+  },
+  "E05": {
+    "documents": [
+      {
+        "id": "r0_known",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "R0 known-value handling: items whose value is missing or Unknown are excluded from constrained rule antecedents. Unknown smoking status is not recoded as never smoked. This filters candidate rule items only: all discovery rows remain in support, confidence and lift denominators. No complete-case cohort is created."
+      },
+      {
+        "id": "r0_panel",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "The R0 clinical antecedent panel consists of age, hypertension, heart_disease, avg_glucose_level, bmi, and smoking_status. Every antecedent item must belong to that panel when the R0 panel is requested. The R0 target is stroke=1. This is the project's analysis scope, not a medically exhaustive list of risk factors."
+      },
+      {
+        "id": "encoding",
+        "source": "experiments/real_data/run_stroke_comparison.py:encode",
+        "kind": "implementation_documentation",
+        "text": "R0 encoding replaces age, avg_glucose_level and bmi with training quartile labels Q1 through Q4, retaining missing explicitly. These are empirical bins, not clinical diagnostic thresholds. Exact numeric predicates that cut through a bin cannot be represented without changing the encoding; do not approximate them with a quartile. avg_glucose_level is not a recorded diabetes diagnosis."
+      },
+      {
+        "id": "r0_cardio",
+        "source": "experiments/real_data/run_stroke_comparison.py:relevant/evaluate_rules",
+        "kind": "project_analysis_policy",
+        "text": "R0 cardio-focused means a rule already satisfies the R0 clinical panel and known-value handling, and its antecedent contains at least one of hypertension=1 OR heart_disease=1. It does not require both diagnoses, and negative indicators do not satisfy this positive-cardio requirement. The original R0 length cap is three antecedent items."
+      }
+    ],
+    "scores": [
+      0.21556858291362813,
+      0.16288962051285388,
+      0.14673938102044018,
+      0.12143812733157047
+    ],
+    "retrieval_ms": 0.2691999998205574
+  },
+  "E06": {
+    "documents": [
+      {
+        "id": "encoding",
+        "source": "experiments/real_data/run_stroke_comparison.py:encode",
+        "kind": "implementation_documentation",
+        "text": "R0 encoding replaces age, avg_glucose_level and bmi with training quartile labels Q1 through Q4, retaining missing explicitly. These are empirical bins, not clinical diagnostic thresholds. Exact numeric predicates that cut through a bin cannot be represented without changing the encoding; do not approximate them with a quartile. avg_glucose_level is not a recorded diabetes diagnosis."
+      },
+      {
+        "id": "r0_panel",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "The R0 clinical antecedent panel consists of age, hypertension, heart_disease, avg_glucose_level, bmi, and smoking_status. Every antecedent item must belong to that panel when the R0 panel is requested. The R0 target is stroke=1. This is the project's analysis scope, not a medically exhaustive list of risk factors."
+      },
+      {
+        "id": "r0_known",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "R0 known-value handling: items whose value is missing or Unknown are excluded from constrained rule antecedents. Unknown smoking status is not recoded as never smoked. This filters candidate rule items only: all discovery rows remain in support, confidence and lift denominators. No complete-case cohort is created."
+      },
+      {
+        "id": "r0_cardio",
+        "source": "experiments/real_data/run_stroke_comparison.py:relevant/evaluate_rules",
+        "kind": "project_analysis_policy",
+        "text": "R0 cardio-focused means a rule already satisfies the R0 clinical panel and known-value handling, and its antecedent contains at least one of hypertension=1 OR heart_disease=1. It does not require both diagnoses, and negative indicators do not satisfy this positive-cardio requirement. The original R0 length cap is three antecedent items."
+      }
+    ],
+    "scores": [
+      0.22775238922545835,
+      0.19531929707730727,
+      0.15609381848187137,
+      0.14985481108185325
+    ],
+    "retrieval_ms": 0.2816000001075736
+  },
+  "D01": {
+    "documents": [
+      {
+        "id": "cdc_behaviors",
+        "source": "https://www.cdc.gov/stroke/risk-factors/index.html",
+        "kind": "primary_source_paraphrase",
+        "text": "CDC Risk Factors for Stroke, Behaviors that can increase risk: the behaviors discussed are diet, physical activity, alcohol consumption and tobacco use or cigarette smoking. Obesity, hypertension, high cholesterol and diabetes are also mentioned as conditions connected with behaviors; they are not direct measurements of those behaviors."
+      },
+      {
+        "id": "cdc_conditions",
+        "source": "https://www.cdc.gov/stroke/risk-factors/index.html",
+        "kind": "primary_source_paraphrase",
+        "text": "CDC Risk Factors for Stroke, Conditions that can increase risk: the listed conditions include previous stroke or TIA, high blood pressure, high cholesterol, heart disease, diabetes, obesity and sickle cell disease. Heart disease includes several heart disorders. This list is not a dataset dictionary or a rule requiring every patient to have these conditions."
+      },
+      {
+        "id": "cdc_other",
+        "source": "https://www.cdc.gov/stroke/risk-factors/index.html",
+        "kind": "primary_source_paraphrase",
+        "text": "CDC Risk Factors for Stroke, Other factors: the page discusses family history and genetics, age, sex, and race or ethnicity. The clinical discussion does not prescribe this experiment's item encoding, mining thresholds or allowed antecedent panel."
+      },
+      {
+        "id": "r0_known",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "R0 known-value handling: items whose value is missing or Unknown are excluded from constrained rule antecedents. Unknown smoking status is not recoded as never smoked. This filters candidate rule items only: all discovery rows remain in support, confidence and lift denominators. No complete-case cohort is created."
+      }
+    ],
+    "scores": [
+      0.4723060580840115,
+      0.2198436809316066,
+      0.14854606105495013,
+      0.14489606351210096
+    ],
+    "retrieval_ms": 0.3246999999646505
+  },
+  "D02": {
+    "documents": [
+      {
+        "id": "cdc_conditions",
+        "source": "https://www.cdc.gov/stroke/risk-factors/index.html",
+        "kind": "primary_source_paraphrase",
+        "text": "CDC Risk Factors for Stroke, Conditions that can increase risk: the listed conditions include previous stroke or TIA, high blood pressure, high cholesterol, heart disease, diabetes, obesity and sickle cell disease. Heart disease includes several heart disorders. This list is not a dataset dictionary or a rule requiring every patient to have these conditions."
+      },
+      {
+        "id": "cdc_behaviors",
+        "source": "https://www.cdc.gov/stroke/risk-factors/index.html",
+        "kind": "primary_source_paraphrase",
+        "text": "CDC Risk Factors for Stroke, Behaviors that can increase risk: the behaviors discussed are diet, physical activity, alcohol consumption and tobacco use or cigarette smoking. Obesity, hypertension, high cholesterol and diabetes are also mentioned as conditions connected with behaviors; they are not direct measurements of those behaviors."
+      },
+      {
+        "id": "cdc_other",
+        "source": "https://www.cdc.gov/stroke/risk-factors/index.html",
+        "kind": "primary_source_paraphrase",
+        "text": "CDC Risk Factors for Stroke, Other factors: the page discusses family history and genetics, age, sex, and race or ethnicity. The clinical discussion does not prescribe this experiment's item encoding, mining thresholds or allowed antecedent panel."
+      },
+      {
+        "id": "r0_known",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "R0 known-value handling: items whose value is missing or Unknown are excluded from constrained rule antecedents. Unknown smoking status is not recoded as never smoked. This filters candidate rule items only: all discovery rows remain in support, confidence and lift denominators. No complete-case cohort is created."
+      }
+    ],
+    "scores": [
+      0.23943641737167015,
+      0.2230966906049279,
+      0.15355020399678626,
+      0.12491292527386132
+    ],
+    "retrieval_ms": 0.30319999996208935
+  },
+  "D03": {
+    "documents": [
+      {
+        "id": "r0_panel",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "The R0 clinical antecedent panel consists of age, hypertension, heart_disease, avg_glucose_level, bmi, and smoking_status. Every antecedent item must belong to that panel when the R0 panel is requested. The R0 target is stroke=1. This is the project's analysis scope, not a medically exhaustive list of risk factors."
+      },
+      {
+        "id": "r0_known",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "R0 known-value handling: items whose value is missing or Unknown are excluded from constrained rule antecedents. Unknown smoking status is not recoded as never smoked. This filters candidate rule items only: all discovery rows remain in support, confidence and lift denominators. No complete-case cohort is created."
+      },
+      {
+        "id": "r0_cardio",
+        "source": "experiments/real_data/run_stroke_comparison.py:relevant/evaluate_rules",
+        "kind": "project_analysis_policy",
+        "text": "R0 cardio-focused means a rule already satisfies the R0 clinical panel and known-value handling, and its antecedent contains at least one of hypertension=1 OR heart_disease=1. It does not require both diagnoses, and negative indicators do not satisfy this positive-cardio requirement. The original R0 length cap is three antecedent items."
+      },
+      {
+        "id": "cdc_other",
+        "source": "https://www.cdc.gov/stroke/risk-factors/index.html",
+        "kind": "primary_source_paraphrase",
+        "text": "CDC Risk Factors for Stroke, Other factors: the page discusses family history and genetics, age, sex, and race or ethnicity. The clinical discussion does not prescribe this experiment's item encoding, mining thresholds or allowed antecedent panel."
+      }
+    ],
+    "scores": [
+      0.2929217007366719,
+      0.2706954488591383,
+      0.2677814807714257,
+      0.08155192647939809
+    ],
+    "retrieval_ms": 0.26459999980943394
+  },
+  "D04": {
+    "documents": [
+      {
+        "id": "r0_cardio",
+        "source": "experiments/real_data/run_stroke_comparison.py:relevant/evaluate_rules",
+        "kind": "project_analysis_policy",
+        "text": "R0 cardio-focused means a rule already satisfies the R0 clinical panel and known-value handling, and its antecedent contains at least one of hypertension=1 OR heart_disease=1. It does not require both diagnoses, and negative indicators do not satisfy this positive-cardio requirement. The original R0 length cap is three antecedent items."
+      },
+      {
+        "id": "r0_panel",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "The R0 clinical antecedent panel consists of age, hypertension, heart_disease, avg_glucose_level, bmi, and smoking_status. Every antecedent item must belong to that panel when the R0 panel is requested. The R0 target is stroke=1. This is the project's analysis scope, not a medically exhaustive list of risk factors."
+      },
+      {
+        "id": "r0_known",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "R0 known-value handling: items whose value is missing or Unknown are excluded from constrained rule antecedents. Unknown smoking status is not recoded as never smoked. This filters candidate rule items only: all discovery rows remain in support, confidence and lift denominators. No complete-case cohort is created."
+      },
+      {
+        "id": "cdc_other",
+        "source": "https://www.cdc.gov/stroke/risk-factors/index.html",
+        "kind": "primary_source_paraphrase",
+        "text": "CDC Risk Factors for Stroke, Other factors: the page discusses family history and genetics, age, sex, and race or ethnicity. The clinical discussion does not prescribe this experiment's item encoding, mining thresholds or allowed antecedent panel."
+      }
+    ],
+    "scores": [
+      0.4756845958534827,
+      0.27747811701442443,
+      0.14862586795985155,
+      0.1061397407784749
+    ],
+    "retrieval_ms": 0.32959999998638523
+  },
+  "U01": {
+    "documents": [
+      {
+        "id": "encoding",
+        "source": "experiments/real_data/run_stroke_comparison.py:encode",
+        "kind": "implementation_documentation",
+        "text": "R0 encoding replaces age, avg_glucose_level and bmi with training quartile labels Q1 through Q4, retaining missing explicitly. These are empirical bins, not clinical diagnostic thresholds. Exact numeric predicates that cut through a bin cannot be represented without changing the encoding; do not approximate them with a quartile. avg_glucose_level is not a recorded diabetes diagnosis."
+      },
+      {
+        "id": "cdc_other",
+        "source": "https://www.cdc.gov/stroke/risk-factors/index.html",
+        "kind": "primary_source_paraphrase",
+        "text": "CDC Risk Factors for Stroke, Other factors: the page discusses family history and genetics, age, sex, and race or ethnicity. The clinical discussion does not prescribe this experiment's item encoding, mining thresholds or allowed antecedent panel."
+      },
+      {
+        "id": "r0_panel",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "The R0 clinical antecedent panel consists of age, hypertension, heart_disease, avg_glucose_level, bmi, and smoking_status. Every antecedent item must belong to that panel when the R0 panel is requested. The R0 target is stroke=1. This is the project's analysis scope, not a medically exhaustive list of risk factors."
+      },
+      {
+        "id": "r0_cardio",
+        "source": "experiments/real_data/run_stroke_comparison.py:relevant/evaluate_rules",
+        "kind": "project_analysis_policy",
+        "text": "R0 cardio-focused means a rule already satisfies the R0 clinical panel and known-value handling, and its antecedent contains at least one of hypertension=1 OR heart_disease=1. It does not require both diagnoses, and negative indicators do not satisfy this positive-cardio requirement. The original R0 length cap is three antecedent items."
+      }
+    ],
+    "scores": [
+      0.2369735626497822,
+      0.14827073202769242,
+      0.09379805772050231,
+      0.0693880986332844
+    ],
+    "retrieval_ms": 0.30280000009952346
+  },
+  "U02": {
+    "documents": [
+      {
+        "id": "encoding",
+        "source": "experiments/real_data/run_stroke_comparison.py:encode",
+        "kind": "implementation_documentation",
+        "text": "R0 encoding replaces age, avg_glucose_level and bmi with training quartile labels Q1 through Q4, retaining missing explicitly. These are empirical bins, not clinical diagnostic thresholds. Exact numeric predicates that cut through a bin cannot be represented without changing the encoding; do not approximate them with a quartile. avg_glucose_level is not a recorded diabetes diagnosis."
+      },
+      {
+        "id": "cdc_other",
+        "source": "https://www.cdc.gov/stroke/risk-factors/index.html",
+        "kind": "primary_source_paraphrase",
+        "text": "CDC Risk Factors for Stroke, Other factors: the page discusses family history and genetics, age, sex, and race or ethnicity. The clinical discussion does not prescribe this experiment's item encoding, mining thresholds or allowed antecedent panel."
+      },
+      {
+        "id": "r0_panel",
+        "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+        "kind": "project_analysis_policy",
+        "text": "The R0 clinical antecedent panel consists of age, hypertension, heart_disease, avg_glucose_level, bmi, and smoking_status. Every antecedent item must belong to that panel when the R0 panel is requested. The R0 target is stroke=1. This is the project's analysis scope, not a medically exhaustive list of risk factors."
+      },
+      {
+        "id": "r0_cardio",
+        "source": "experiments/real_data/run_stroke_comparison.py:relevant/evaluate_rules",
+        "kind": "project_analysis_policy",
+        "text": "R0 cardio-focused means a rule already satisfies the R0 clinical panel and known-value handling, and its antecedent contains at least one of hypertension=1 OR heart_disease=1. It does not require both diagnoses, and negative indicators do not satisfy this positive-cardio requirement. The original R0 length cap is three antecedent items."
+      }
+    ],
+    "scores": [
+      0.28245292466717326,
+      0.22232359498460344,
+      0.14064489403816133,
+      0.053988822469236954
+    ],
+    "retrieval_ms": 0.27219999992667
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "task_id": "E06",
+  "arm": "rag_tfidf",
+  "repeat": 1,
+  "retrieval_ms": 0.2816000001075736,
+  "document_ids": [
+    "encoding",
+    "r0_panel",
+    "r0_known",
+    "r0_cardio"
+  ],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 1179,
+    "candidatesTokenCount": 177,
+    "totalTokenCount": 2628,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1179
+      }
+    ],
+    "thoughtsTokenCount": 1272,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\n  \"status\": \"ok\",\n  \"constraint\": {\n    \"rhs\": \"stroke=1\",\n    \"lhs_fields\": [\n      \"age\",\n      \"avg_glucose_level\",\n      \"hypertension\",\n      \"heart_disease\"\n    ],\n    \"required_all\": [\n      \"age=Q4\",\n      \"avg_glucose_level=Q4\"\n    ],\n    \"required_any\": [],\n    \"excluded_items\": [],\n    \"exclude_unknown\": true,\n    \"max_lhs\": 3\n  },\n  \"evidence_ids\": [],\n  \"reason\": \"The request maps directly to the schema constraints, specifying the required antecedent items, allowed fields, maximum antecedent length, and exclusion of unknown/missing values.\"\n}",
+  "generation_ms": 25979.885199999444
+}

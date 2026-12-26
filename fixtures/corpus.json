@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cdc_conditions",
+    "source": "https://www.cdc.gov/stroke/risk-factors/index.html",
+    "kind": "primary_source_paraphrase",
+    "text": "CDC Risk Factors for Stroke, Conditions that can increase risk: the listed conditions include previous stroke or TIA, high blood pressure, high cholesterol, heart disease, diabetes, obesity and sickle cell disease. Heart disease includes several heart disorders. This list is not a dataset dictionary or a rule requiring every patient to have these conditions."
+  },
+  {
+    "id": "cdc_behaviors",
+    "source": "https://www.cdc.gov/stroke/risk-factors/index.html",
+    "kind": "primary_source_paraphrase",
+    "text": "CDC Risk Factors for Stroke, Behaviors that can increase risk: the behaviors discussed are diet, physical activity, alcohol consumption and tobacco use or cigarette smoking. Obesity, hypertension, high cholesterol and diabetes are also mentioned as conditions connected with behaviors; they are not direct measurements of those behaviors."
+  },
+  {
+    "id": "cdc_other",
+    "source": "https://www.cdc.gov/stroke/risk-factors/index.html",
+    "kind": "primary_source_paraphrase",
+    "text": "CDC Risk Factors for Stroke, Other factors: the page discusses family history and genetics, age, sex, and race or ethnicity. The clinical discussion does not prescribe this experiment's item encoding, mining thresholds or allowed antecedent panel."
+  },
+  {
+    "id": "r0_panel",
+    "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+    "kind": "project_analysis_policy",
+    "text": "The R0 clinical antecedent panel consists of age, hypertension, heart_disease, avg_glucose_level, bmi, and smoking_status. Every antecedent item must belong to that panel when the R0 panel is requested. The R0 target is stroke=1. This is the project's analysis scope, not a medically exhaustive list of risk factors."
+  },
+  {
+    "id": "r0_known",
+    "source": "reports/real_data/R0_stroke/attempt_01/PROTOCOL.json",
+    "kind": "project_analysis_policy",
+    "text": "R0 known-value handling: items whose value is missing or Unknown are excluded from constrained rule antecedents. Unknown smoking status is not recoded as never smoked. This filters candidate rule items only: all discovery rows remain in support, confidence and lift denominators. No complete-case cohort is created."
+  },
+  {
+    "id": "r0_cardio",
+    "source": "experiments/real_data/run_stroke_comparison.py:relevant/evaluate_rules",
+    "kind": "project_analysis_policy",
+    "text": "R0 cardio-focused means a rule already satisfies the R0 clinical panel and known-value handling, and its antecedent contains at least one of hypertension=1 OR heart_disease=1. It does not require both diagnoses, and negative indicators do not satisfy this positive-cardio requirement. The original R0 length cap is three antecedent items."
+  },
+  {
+    "id": "encoding",
+    "source": "experiments/real_data/run_stroke_comparison.py:encode",
+    "kind": "implementation_documentation",
+    "text": "R0 encoding replaces age, avg_glucose_level and bmi with training quartile labels Q1 through Q4, retaining missing explicitly. These are empirical bins, not clinical diagnostic thresholds. Exact numeric predicates that cut through a bin cannot be represented without changing the encoding; do not approximate them with a quartile. avg_glucose_level is not a recorded diabetes diagnosis."
+  },
+  {
+    "id": "metrics",
+    "source": "experiments/real_data/run_stroke_comparison.py",
+    "kind": "implementation_documentation",
+    "text": "R0 support is count(A and B)/N, confidence is count(A and B)/count(A), lift is confidence divided by count(B)/N. N is the full discovery split. The thresholds for this study are externally fixed; extracted constraints must not change them or subset patient rows."
+  },
+  {
+    "id": "retail",
+    "source": "local:unrelated-domain-note",
+    "kind": "authored_distractor",
+    "text": "In grocery basket mining, antecedents and consequents can be products such as bread, milk or fruit. Retail category restrictions describe a different dataset and must not be applied to the Stroke columns."
+  }
+]

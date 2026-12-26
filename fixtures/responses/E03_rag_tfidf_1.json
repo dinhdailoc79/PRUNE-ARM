@@ -1,0 +1,32 @@
+{
+  "task_id": "E03",
+  "arm": "rag_tfidf",
+  "repeat": 1,
+  "retrieval_ms": 0.32210000017585116,
+  "document_ids": [
+    "r0_panel",
+    "r0_cardio",
+    "r0_known",
+    "cdc_behaviors"
+  ],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 1167,
+    "candidatesTokenCount": 208,
+    "totalTokenCount": 3000,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1167
+      }
+    ],
+    "thoughtsTokenCount": 1625,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\n  \"status\": \"ok\",\n  \"constraint\": {\n    \"rhs\": \"stroke=1\",\n    \"lhs_fields\": [\n      \"age\",\n      \"hypertension\",\n      \"heart_disease\"\n    ],\n    \"required_all\": [],\n    \"required_any\": [\n      \"hypertension=1\",\n      \"heart_disease=1\"\n    ],\n    \"excluded_items\": [],\n    \"exclude_unknown\": true,\n    \"max_lhs\": 3\n  },\n  \"evidence_ids\": [\n    \"r0_cardio\",\n    \"r0_known\"\n  ],\n  \"reason\": \"The request maps directly to the schema constraints, specifying stroke=1 as the consequent, limiting the antecedent fields to age, hypertension, and heart_disease, requiring at least one of hypertension=1 or heart_disease=1, and excluding missing or Unknown values.\"\n}",
+  "generation_ms": 33890.13060000002
+}

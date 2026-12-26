@@ -1,0 +1,27 @@
+{
+  "task_id": "E04",
+  "arm": "llm_no_retrieval",
+  "repeat": 0,
+  "retrieval_ms": 0.0,
+  "document_ids": [],
+  "model_requested": "gemini-3.5-flash",
+  "http_status": 200,
+  "error": null,
+  "model_version": "gemini-3.5-flash",
+  "usage": {
+    "promptTokenCount": 729,
+    "candidatesTokenCount": 179,
+    "totalTokenCount": 1875,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 729
+      }
+    ],
+    "thoughtsTokenCount": 967,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "text": "{\n  \"status\": \"ok\",\n  \"constraint\": {\n    \"rhs\": \"stroke=1\",\n    \"lhs_fields\": [\n      \"age\",\n      \"bmi\",\n      \"smoking_status\"\n    ],\n    \"required_all\": [\n      \"smoking_status=smokes\"\n    ],\n    \"required_any\": [],\n    \"excluded_items\": [],\n    \"exclude_unknown\": true,\n    \"max_lhs\": 2\n  },\n  \"evidence_ids\": [],\n  \"reason\": \"The request is fully compatible with the schema constraints: targeting stroke=1, limiting LHS fields to age, bmi, and smoking_status with a maximum of 2 items, requiring 'smoking_status=smokes', and setting exclude_unknown to true.\"\n}",
+  "generation_ms": 10206.112500000017
+}

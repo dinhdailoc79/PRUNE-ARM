@@ -1,0 +1,56 @@
+{
+  "vocabulary": [
+    "Residence_type=Rural",
+    "Residence_type=Urban",
+    "age=Q1",
+    "age=Q2",
+    "age=Q3",
+    "age=Q4",
+    "avg_glucose_level=Q1",
+    "avg_glucose_level=Q2",
+    "avg_glucose_level=Q3",
+    "avg_glucose_level=Q4",
+    "bmi=Q1",
+    "bmi=Q2",
+    "bmi=Q3",
+    "bmi=Q4",
+    "bmi=missing",
+    "ever_married=No",
+    "ever_married=Yes",
+    "gender=Female",
+    "gender=Male",
+    "gender=Other",
+    "heart_disease=0",
+    "heart_disease=1",
+    "hypertension=0",
+    "hypertension=1",
+    "smoking_status=Unknown",
+    "smoking_status=formerly smoked",
+    "smoking_status=never smoked",
+    "smoking_status=smokes",
+    "stroke=0",
+    "stroke=1",
+    "work_type=Govt_job",
+    "work_type=Never_worked",
+    "work_type=Private",
+    "work_type=Self-employed",
+    "work_type=children"
+  ],
+  "quartile_cuts": {
+    "age": [
+      26.0,
+      45.0,
+      61.0
+    ],
+    "avg_glucose_level": [
+      77.46,
+      91.71,
+      113.63
+    ],
+    "bmi": [
+      23.5,
+      28.0,
+      33.1
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "paper": "TAIMMA 2027 Paper #503 (Springer CCIS)",
+  "files": {
+    "output_schema.json": "275f6147ea32b503d2e40e1e7305041c96e4b6d91d6685bff070c3c5b418773d",
+    "public_schema.json": "bd0f34348eed85134d3e2b3ede11515798075a63b5618a9f34ad61ff7db32ca0"
+  }
+}

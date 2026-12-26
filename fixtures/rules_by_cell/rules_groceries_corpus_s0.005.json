@@ -1,0 +1,199 @@
+[
+  {
+    "lhs": [
+      "item=bottled beer",
+      "item=yogurt"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 91,
+    "b": 2513,
+    "ab": 51
+  },
+  {
+    "lhs": [
+      "item=bottled water",
+      "item=yogurt"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 226,
+    "b": 2513,
+    "ab": 95
+  },
+  {
+    "lhs": [
+      "item=brown bread",
+      "item=yogurt"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 143,
+    "b": 2513,
+    "ab": 70
+  },
+  {
+    "lhs": [
+      "item=butter",
+      "item=yogurt"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 144,
+    "b": 2513,
+    "ab": 92
+  },
+  {
+    "lhs": [
+      "item=citrus fruit",
+      "item=yogurt"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 213,
+    "b": 2513,
+    "ab": 101
+  },
+  {
+    "lhs": [
+      "item=coffee",
+      "item=yogurt"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 96,
+    "b": 2513,
+    "ab": 50
+  },
+  {
+    "lhs": [
+      "item=curd"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 524,
+    "b": 2513,
+    "ab": 257
+  },
+  {
+    "lhs": [
+      "item=curd",
+      "item=rolls/buns"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 99,
+    "b": 2513,
+    "ab": 58
+  },
+  {
+    "lhs": [
+      "item=curd",
+      "item=root vegetables"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 107,
+    "b": 2513,
+    "ab": 61
+  },
+  {
+    "lhs": [
+      "item=curd",
+      "item=tropical fruit"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 101,
+    "b": 2513,
+    "ab": 64
+  },
+  {
+    "lhs": [
+      "item=curd",
+      "item=yogurt"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 170,
+    "b": 2513,
+    "ab": 99
+  },
+  {
+    "lhs": [
+      "item=pip fruit",
+      "item=yogurt"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 177,
+    "b": 2513,
+    "ab": 94
+  },
+  {
+    "lhs": [
+      "item=rolls/buns",
+      "item=yogurt"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 338,
+    "b": 2513,
+    "ab": 153
+  },
+  {
+    "lhs": [
+      "item=root vegetables",
+      "item=tropical fruit",
+      "item=yogurt"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 80,
+    "b": 2513,
+    "ab": 56
+  },
+  {
+    "lhs": [
+      "item=root vegetables",
+      "item=yogurt"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 254,
+    "b": 2513,
+    "ab": 143
+  },
+  {
+    "lhs": [
+      "item=soda",
+      "item=yogurt"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 269,
+    "b": 2513,
+    "ab": 103
+  },
+  {
+    "lhs": [
+      "item=tropical fruit",
+      "item=yogurt"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 288,
+    "b": 2513,
+    "ab": 149
+  },
+  {
+    "lhs": [
+      "item=yogurt"
+    ],
+    "rhs": "item=whole milk",
+    "N": 9835,
+    "a": 1372,
+    "b": 2513,
+    "ab": 551
+  }
+]
